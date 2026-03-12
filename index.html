@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UE-473 Social Services Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .tab-active { border-bottom: 4px solid #3b82f6; color: #1d4ed8; font-weight: bold; }
+        .content-hidden { display: none; }
+        
+        /* Hide default details marker */
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800 antialiased">
+
+    <!-- Top Navigation -->
+    <nav class="bg-blue-700 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 mr-3 text-blue-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                    <span class="font-bold text-xl tracking-tight">UE-473: Social Services</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row gap-8">
+        
+        <!-- Sidebar / Navigation -->
+        <aside class="w-full md:w-1/4 bg-white rounded-lg shadow-sm p-4 h-fit sticky top-24">
+            <h2 class="text-lg font-bold text-gray-700 mb-4 border-b pb-2">Navigation</h2>
+            
+            <div class="flex md:flex-col gap-2 overflow-x-auto">
+                <button onclick="switchTab('study-guide')" id="tab-study-guide" class="text-left px-4 py-2 rounded-md bg-blue-50 text-blue-700 font-medium hover:bg-blue-100 transition whitespace-nowrap">
+                    Full Study Guide
+                </button>
+                <button onclick="switchTab('exam-prep')" id="tab-exam-prep" class="text-left px-4 py-2 rounded-md text-gray-600 hover:bg-gray-50 transition whitespace-nowrap">
+                    Important Exam Topics
+                </button>
+                <button onclick="switchTab('solved-paper')" id="tab-solved-paper" class="text-left px-4 py-2 rounded-md text-gray-600 hover:bg-gray-50 transition whitespace-nowrap">
+                    Solved Past Paper
+                </button>
+            </div>
+        </aside>
+
+        <!-- Content Area -->
+        <main class="w-full md:w-3/4">
+            
+            <!-- SECTION: FULL STUDY GUIDE -->
+            <div id="study-guide" class="space-y-6">
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                    <h1 class="text-2xl font-bold text-gray-900 mb-2">Complete Course Guide</h1>
+                    <p class="text-gray-600">This section contains the detailed explanation of all 25 syllabus topics. Click on any module or topic to expand and read the details.</p>
+                </div>
+
+                <!-- Module 1 -->
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-2xl font-bold text-blue-700 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Module 1: Foundations of Social Work (Topics 1 to 5)
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <!-- Topic 1 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 1: Basic Concepts and Scope of Social Work
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Social work is an academic discipline focused on improving the well being of individuals and communities.</li>
+                                    <li>It provides a structured approach to solving complex problems in human relationships and environments.</li>
+                                    <li>The practice actively intervenes where people interact with their physical and social surroundings.</li>
+                                    <li>It uses scientific knowledge and human values to address personal struggles and broad social issues.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>It is important because it provides a necessary safety net for vulnerable populations.</li>
+                                    <li>Governments use it to stabilize society, reduce crime rates, and improve overall public health.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Focuses on problem solving and direct change.</li>
+                                    <li>Promotes human rights and social justice.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Helping a homeless individual find a temporary shelter.</li>
+                                    <li><em>Complex:</em> Designing a city wide intervention program to eradicate chronic homelessness.</li>
+                                </ul>
+                                <p><strong>Innovative Perspective:</strong> Traditional charity is a temporary fix. True social work must dismantle oppressive systems. We must shift from reactive care to proactive social engineering.</p>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Core Idea</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody><tr><td class="py-2 px-4 border-b font-medium">Scope</td><td class="py-2 px-4 border-b">Enhances social functioning and dismantles oppressive systems.</td><td class="py-2 px-4 border-b">Move from reactive charity to proactive social engineering.</td></tr></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 2 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 2: Social Service Philosophical Base
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>The philosophical base is the core set of values that guides professional behavior in social work.</li>
+                                    <li>It relies heavily on the absolute belief that every human being has inherent dignity and worth.</li>
+                                    <li>This foundation demands that workers treat people equally regardless of their background or past mistakes.</li>
+                                    <li>It shifts the focus from simply giving charity to actively promoting social justice and human rights.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>It is used to create a strict ethical code that prevents social workers from abusing their power.</li>
+                                    <li>It is important because it ensures interventions respect a person's culture and personal choices.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Respect for individual autonomy.</li>
+                                    <li>Belief in the human capacity for growth.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Asking a client what they want to achieve rather than telling them.</li>
+                                    <li><em>Complex:</em> Redesigning an entire agency policy to remove biases that disadvantage minority clients.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Core Idea</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody><tr><td class="py-2 px-4 border-b font-medium">Values</td><td class="py-2 px-4 border-b">Human dignity and social justice form the foundation.</td><td class="py-2 px-4 border-b">Ethics must evolve to address digital privacy and algorithmic bias.</td></tr></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 3 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 3: Generic Principles of Social Service
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Generic principles are the universal rules that dictate how a social worker interacts with a client.</li>
+                                    <li>They provide a practical framework to build trust and encourage positive change in individuals.</li>
+                                    <li>These rules apply to every single case regardless of the specific problem a client faces.</li>
+                                    <li>They ensure that the professional relationship remains helpful, respectful, and entirely strictly bound.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Professionals use these principles daily to navigate very difficult emotional situations with clients.</li>
+                                    <li>They are important because they prevent the social worker from imposing their own personal beliefs on others.</li>
+                                </ul>
+                                <p><strong>Subtopics and Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Acceptance:</em> Recognizing clients exactly as they are without judgment.</li>
+                                    <li><em>Individualization:</em> Treating each client as a completely unique entity.</li>
+                                    <li><em>Confidentiality:</em> Keeping all client information private.</li>
+                                    <li><em>Self Determination:</em> Empowering clients to make their own choices.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple (Confidentiality):</em> Not telling your friends about a client's specific struggles.</li>
+                                    <li><em>Complex (Self Determination):</em> Guiding a victim of domestic abuse through options but allowing them the final choice.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Principle</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Acceptance</td><td class="py-2 px-4 border-b">Non judgmental recognition of reality.</td><td class="py-2 px-4 border-b">Acceptance does not mean tolerating systemic abuse.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Confidentiality</td><td class="py-2 px-4 border-b">Protecting client data and privacy.</td><td class="py-2 px-4 border-b">Requires advanced cybersecurity training for modern social workers.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 4 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 4: Islamic Concept of Social Service
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>This is a welfare model based entirely on Quranic teachings and the traditions of the Sunnah.</li>
+                                    <li>It emphasizes mutual responsibility among citizens to protect the most vulnerable members of society.</li>
+                                    <li>The system mandates wealth redistribution to ensure basic survival needs are met for everyone.</li>
+                                    <li>It relies on concepts like social justice (Adl) and continuous benevolence (Ihsan) to build a strong community.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Islamic states use it to design economic policies that naturally prevent extreme wealth hoarding.</li>
+                                    <li>It is important because it links social responsibility directly to a person's spiritual obligations.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Obligatory charity (Zakat).</li>
+                                    <li>Voluntary charity (Sadaqah).</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Giving food to a hungry neighbor (Sadaqah).</li>
+                                    <li><em>Complex:</em> A state collecting Zakat centrally to fund free national healthcare for the poor.</li>
+                                </ul>
+                                <p><strong>Innovative Perspective:</strong> Blockchain technology can automate Zakat collection and distribution globally. This ensures zero corruption and instant delivery of funds.</p>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Concept</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody><tr><td class="py-2 px-4 border-b font-medium">Zakat / Sadaqah</td><td class="py-2 px-4 border-b">Wealth redistribution to eradicate poverty.</td><td class="py-2 px-4 border-b">Automate Zakat globally using secure blockchain technology.</td></tr></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 5 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 5: Social Service Policy
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Social policy involves the official guidelines formulated by governments to improve human welfare.</li>
+                                    <li>These documents outline exactly how a country will address specific social needs and widespread problems.</li>
+                                    <li>They dictate the rules for creating support programs and distributing national financial resources.</li>
+                                    <li>Policy transforms abstract political promises into actual services that reach citizens on the ground.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Governments use policies to allocate tax dollars systematically to education, health, and housing.</li>
+                                    <li>They are important because they create legal rights for citizens to demand help from the state.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Acts as a rigid blueprint for national resource allocation.</li>
+                                    <li>Requires constant updates based on changing social conditions.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> A local rule providing free lunches in public schools.</li>
+                                    <li><em>Complex:</em> A national policy establishing Universal Basic Income for all citizens below the poverty line.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Component</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody><tr><td class="py-2 px-4 border-b font-medium">Policy</td><td class="py-2 px-4 border-b">Government blueprints for social intervention.</td><td class="py-2 px-4 border-b">Use predictive AI models to formulate and test social policies.</td></tr></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <!-- Module 2 -->
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-2xl font-bold text-blue-700 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Module 2: Methods and Practice (Topics 6 to 8)
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <!-- Topic 6 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 6: Primary and Secondary Methods
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>These are the systematic and scientific techniques social workers use to help clients solve problems.</li>
+                                    <li>Primary methods involve direct, face to face interaction with individuals, groups, or local communities.</li>
+                                    <li>Secondary methods are indirect approaches that support the primary work from behind the scenes.</li>
+                                    <li>Together they form a complete toolkit for addressing issues at both the micro and macro levels of society.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Agencies use these methods to standardize care and ensure every client receives effective treatment.</li>
+                                    <li>They are important because they provide a structured way to measure if an intervention actually works.</li>
+                                </ul>
+                                <p><strong>Primary Methods (Direct contact):</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Social Casework:</em> Helping individuals solve personal problems.</li>
+                                    <li><em>Social Group Work:</em> Using group dynamics to help members cope with issues.</li>
+                                    <li><em>Community Organization:</em> Mobilizing communities to solve local problems.</li>
+                                </ul>
+                                <p><strong>Secondary Methods (Indirect support):</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Social Action:</em> Advocating for major policy changes.</li>
+                                    <li><em>Social Welfare Administration:</em> Managing social agencies.</li>
+                                    <li><em>Social Work Research:</em> Studying social problems to find solutions.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple (Casework):</em> Counseling a student with dropping grades.</li>
+                                    <li><em>Complex (Social Action):</em> Organizing a national strike and lobbying campaign to pass child labor laws.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Method Type</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Primary</td><td class="py-2 px-4 border-b">Direct intervention (Casework, Group Work).</td><td class="py-2 px-4 border-b">Virtual reality can simulate group work for isolated people.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Secondary</td><td class="py-2 px-4 border-b">Indirect support (Research, Action, Admin).</td><td class="py-2 px-4 border-b">Use big data analytics to drive all secondary research methods.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 7 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 7: Professional and Voluntary Social Service
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>This topic distinguishes between paid experts and unpaid citizens who dedicate their time to helping others.</li>
+                                    <li>Professional service is performed by educated individuals who are bound by legal and ethical standards.</li>
+                                    <li>Voluntary service relies entirely on the goodwill, passion, and free time of community members.</li>
+                                    <li>Both groups are necessary but they serve very different functions within the broader welfare system.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Organizations use volunteers to expand their reach without spending massive amounts of money.</li>
+                                    <li>The distinction is important to determine who is legally liable when handling complex trauma cases.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Professional:</em> Requires a university degree and receives a paid salary.</li>
+                                    <li><em>Voluntary:</em> Driven by passion or religion and operates with flexible hours.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> A student volunteering at a soup kitchen on weekends.</li>
+                                    <li><em>Complex:</em> A licensed clinical social worker managing a high security psychiatric ward.</li>
+                                </ul>
+                                <p><strong>Innovative Perspective:</strong> Untrained volunteers cause harm in complex crises. We must mandate basic training and certification for all community volunteers.</p>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Service Type</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Professional</td><td class="py-2 px-4 border-b">Paid, educated, strictly regulated practice.</td><td class="py-2 px-4 border-b">Professionals must become system architects instead of just counselors.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Voluntary</td><td class="py-2 px-4 border-b">Unpaid, passion driven community help.</td><td class="py-2 px-4 border-b">Untrained volunteers cause harm. Mandate basic training for all.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 8 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 8: Important Fields of Practice
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Fields of practice are the specific environments and specializations where social workers operate daily.</li>
+                                    <li>They represent the different sectors of society that require targeted interventions to function properly.</li>
+                                    <li>Each field demands a unique set of skills and a deep understanding of specific social problems.</li>
+                                    <li>They range from medical facilities and schools to specialized programs for poverty and minority rights.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Universities use these categories to train students in specialized tracks for their future careers.</li>
+                                    <li>They are important because a generalized approach fails to solve complex, domain specific issues like medical trauma.</li>
+                                </ul>
+                                <p><strong>Subtopics and Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Health:</em> Medical social work in hospitals to help patients navigate care.</li>
+                                    <li><em>Education:</em> School social workers addressing bullying or learning disabilities.</li>
+                                    <li><em>Poverty:</em> Economic empowerment and direct financial relief programs.</li>
+                                    <li><em>Minorities:</em> Advocating for equal rights and protection against systemic discrimination.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Providing a wheelchair to a disabled patient in a local hospital.</li>
+                                    <li><em>Complex:</em> Creating an alternative curriculum for students with severe autism.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Field</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Health & Ed</td><td class="py-2 px-4 border-b">Operating in hospitals and schools.</td><td class="py-2 px-4 border-b">Integrate genetic counseling and digital health data tracking.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Poverty</td><td class="py-2 px-4 border-b">Economic relief and minority rights.</td><td class="py-2 px-4 border-b">Direct cryptocurrency cash transfers bypass corrupt intermediaries.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <!-- Module 3 -->
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-2xl font-bold text-blue-700 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Module 3: Institutions and Problems (Topics 9 to 12)
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <!-- Topic 9 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 9: Social Institutions (Structure and Types)
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Social institutions are established sets of norms and subsystems that support the survival of society.</li>
+                                    <li>They are the massive, foundational pillars that organize human behavior into predictable patterns.</li>
+                                    <li>These structures fulfill basic human needs like reproduction, law, education, and resource distribution.</li>
+                                    <li>They interact constantly with each other to maintain complete stability across a whole nation.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Sociologists use these structures to study how power and resources move through a population.</li>
+                                    <li>They are important because the failure of just one institution usually triggers a complete national crisis.</li>
+                                </ul>
+                                <p><strong>Subtopics and Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Family:</em> The primary socialization unit for young children.</li>
+                                    <li><em>Religious:</em> Provides moral frameworks and community bonds.</li>
+                                    <li><em>Political:</em> Maintains law, order, and governance.</li>
+                                    <li><em>Educational:</em> Transmits knowledge, skills, and culture.</li>
+                                    <li><em>Economic:</em> Produces and distributes physical goods and services.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> A local elementary school teaching children to read.</li>
+                                    <li><em>Complex:</em> The global banking system dictating international trade policies.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Institution</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Family / Religion</td><td class="py-2 px-4 border-b">Primary units of socialization and morals.</td><td class="py-2 px-4 border-b">Redefining family structures requires new and adaptive policies.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Economic</td><td class="py-2 px-4 border-b">Systems producing and distributing resources.</td><td class="py-2 px-4 border-b">Post scarcity economic models will drastically change social work.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 10 & 12 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 10 & 12: Social Problems and Their Impact
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Social problems are negative conditions that affect a large number of people simultaneously.</li>
+                                    <li>They are issues that society collectively agrees are harmful and require immediate, organized action to fix.</li>
+                                    <li>These problems act as massive roadblocks to human development and national economic progress.</li>
+                                    <li>They range from immediate threats like crime to slow moving crises like severe overpopulation.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Governments use the study of social problems to decide where to allocate emergency funding.</li>
+                                    <li>Understanding them is important because ignoring them always leads to severe political instability and violence.</li>
+                                </ul>
+                                <p><strong>Types of Social Problems:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Crime & Juvenile Delinquency:</em> Law breaking behavior like organized gang violence.</li>
+                                    <li><em>Overpopulation:</em> Demand exceeding resource capacity resulting in water shortages.</li>
+                                    <li><em>Illiteracy:</em> Inability to read or write which traps generations in poverty.</li>
+                                    <li><em>Unemployment:</em> Willing workers finding no jobs.</li>
+                                </ul>
+                                <p><strong>Innovative Perspective:</strong> Smart cities and vertical farming are necessary interventions to solve urban overpopulation and food scarcity.</p>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Problem</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Overpopulation</td><td class="py-2 px-4 border-b">Strain on resources and city infrastructure.</td><td class="py-2 px-4 border-b">Smart cities and vertical farming are necessary interventions.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Unemployment</td><td class="py-2 px-4 border-b">Wasted human potential and economic drain.</td><td class="py-2 px-4 border-b">Reskilling for AI and automation is an absolute urgent priority.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 11 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 11: The Role of a Social Worker
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>The role of a social worker encompasses the specific duties performed by professionals in the field.</li>
+                                    <li>They act as a critical bridge between vulnerable individuals and massive government service systems.</li>
+                                    <li>These professionals wear multiple hats to meet the completely unpredictable needs of their clients.</li>
+                                    <li>They guide individuals through crises while simultaneously fighting to change bad public policies.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Agencies use these professionals to assess risk in dangerous situations like severe child neglect.</li>
+                                    <li>Their role is important because they translate complex legal rights into actual help for common citizens.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>They act as brokers, advocates, educators, and direct counselors.</li>
+                                    <li>They adapt their approach based on the immediate environment of the client.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Connecting a poor family directly to a local food bank.</li>
+                                    <li><em>Complex:</em> Testifying in court as an expert witness while managing a rehabilitation program.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Role</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Broker</td><td class="py-2 px-4 border-b">Connecting clients with specific resources.</td><td class="py-2 px-4 border-b">AI driven applications will eventually automate the broker role entirely.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Advocate</td><td class="py-2 px-4 border-b">Fighting for client rights and policy changes.</td><td class="py-2 px-4 border-b">Advocacy must happen in digital spaces and massive global forums.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <!-- Module 4 -->
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-2xl font-bold text-blue-700 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Module 4: Social Welfare in Pakistan (Topics 13 to 16)
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <!-- Topic 13 & 14 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 13 & 14: Development of Welfare and Social Legislation
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>This topic covers the historical growth of state sponsored help in Pakistan since its creation in 1947.</li>
+                                    <li>It includes the specific legal frameworks and laws drafted to enforce protections for vulnerable citizens.</li>
+                                    <li>The system evolved rapidly from managing massive refugee crises to building structured government departments.</li>
+                                    <li>Legislation turns basic moral obligations into strict legal requirements that the state must enforce.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>The state uses these laws to prosecute individuals who exploit children, women, or disabled persons.</li>
+                                    <li>The history is important to understand why current systems rely so heavily on local non governmental organizations.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Evolved from post partition emergency relief to structured government departments.</li>
+                                    <li>It relies heavily on local NGOs to fill massive service gaps.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> A local government office distributing Zakat funds.</li>
+                                    <li><em>Complex:</em> Passing the Punjab Destitute and Neglected Children Act to create legal frameworks for protection bureaus.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Concept</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Welfare Evolution</td><td class="py-2 px-4 border-b">From emergency relief to structured departments.</td><td class="py-2 px-4 border-b">Welfare states must become agile digital platforms.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Legislation</td><td class="py-2 px-4 border-b">Laws created to enforce social protection.</td><td class="py-2 px-4 border-b">Laws move too slowly. We need dynamic and tech responsive regulations.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 15 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 15: Services for Specific Demographics
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>These are targeted welfare initiatives designed exclusively to help highly vulnerable population groups.</li>
+                                    <li>Society creates these specific programs because generalized policies often fail to help marginalized citizens.</li>
+                                    <li>They provide specialized care, legal protection, and dedicated funding for distinct groups in need.</li>
+                                    <li>The goal is to level the playing field so these groups can participate fully in normal daily life.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Governments use these programs to allocate mandatory job quotas and specific educational resources.</li>
+                                    <li>They are important to guarantee that physical disabilities or gender do not prevent a person from succeeding.</li>
+                                </ul>
+                                <p><strong>Subtopics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Family and Children:</em> Child protection bureaus and orphanages.</li>
+                                    <li><em>Youth and Labor:</em> Vocational training centers and technical schools.</li>
+                                    <li><em>Women:</em> Dar ul Aman (safe shelters for abused women).</li>
+                                    <li><em>Disabled Persons:</em> Specialized education facilities and quota systems.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> A deaf child attending a specialized sign language school.</li>
+                                    <li><em>Complex:</em> A national mandate requiring 3 percent of all corporate jobs to go to physically disabled individuals.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Demographic</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Women</td><td class="py-2 px-4 border-b">Safe shelters and active protection services.</td><td class="py-2 px-4 border-b">Shift focus from sheltering victims to aggressively prosecuting abusers.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Disabled Persons</td><td class="py-2 px-4 border-b">Specialized education and employment quotas.</td><td class="py-2 px-4 border-b">Brain computer interfaces will completely redefine disability support.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 16 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 16: National and Regional Organizations
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>These are major local non governmental groups providing massive relief and infrastructure across Pakistan.</li>
+                                    <li>They operate completely independently of the government but frequently work alongside state departments.</li>
+                                    <li>These organizations mobilize millions of dollars in private donations to solve severe public problems.</li>
+                                    <li>They have built vast networks of hospitals, schools, and microfinance systems to support the poor.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Citizens use these organizations daily for emergency transport, small business loans, and basic healthcare.</li>
+                                    <li>They are critically important because they often respond much faster to disasters than government agencies.</li>
+                                </ul>
+                                <p><strong>Subtopics and Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Edhi Foundation:</em> Manages the world's largest volunteer ambulance network and numerous orphanages.</li>
+                                    <li><em>Akhuwat:</em> Provides completely interest free microfinance loans to the poor.</li>
+                                    <li><em>Orangi Pilot Project (OPP):</em> Focuses on community led slum upgrading and sanitation.</li>
+                                </ul>
+                                <p><strong>Innovative Perspective:</strong> The success of the Orangi Pilot Project proves that poor communities do not need top down charity. They just need technical guidance to build their own infrastructure.</p>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Organization</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Edhi Foundation</td><td class="py-2 px-4 border-b">Massive emergency response and local orphanages.</td><td class="py-2 px-4 border-b">Needs decentralization to prevent catastrophic systemic failure.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Akhuwat / OPP</td><td class="py-2 px-4 border-b">Microfinance and community led infrastructure.</td><td class="py-2 px-4 border-b">Community equity building always beats top down government charity.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <!-- Module 5 -->
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-2xl font-bold text-blue-700 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Module 5: Global Context (Topics 17 to 19)
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <!-- Topic 17 & 18 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 17 & 18: Global Social Services and Problems
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Global problems are massive, complex issues that cross national borders entirely without restriction.</li>
+                                    <li>They are severe crises that no single country can possibly solve using only its own resources.</li>
+                                    <li>They require united international cooperation, shared intelligence, and massive financial investments to address.</li>
+                                    <li>These issues threaten the basic stability of the entire planet and the survival of massive populations.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Countries use international treaties and global task forces to manage these specific threats cooperatively.</li>
+                                    <li>Understanding them is important because a crisis in one hemisphere directly impacts the economy of the other.</li>
+                                </ul>
+                                <p><strong>Subtopics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Human Trafficking:</em> Modern slavery networks moving people across borders for forced labor.</li>
+                                    <li><em>Environmental Disasters:</em> Severe climate change displacing massive populations.</li>
+                                    <li><em>Immigrant Rights:</em> Protecting refugees fleeing from active war zones.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Sending food aid to a country hit by a sudden massive earthquake.</li>
+                                    <li><em>Complex:</em> Negotiating a multi national treaty to prosecute human trafficking rings operating across Europe and Asia.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Global Issue</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Human Trafficking</td><td class="py-2 px-4 border-b">Cross border modern slavery and exploitation.</td><td class="py-2 px-4 border-b">Use satellite tracking and global databases to dismantle networks.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Climate Disasters</td><td class="py-2 px-4 border-b">Sudden displacement of entire populations.</td><td class="py-2 px-4 border-b">Prepare for mass climate migration with completely new international laws.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 19 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 19: International Organizations
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>International organizations are massive legal entities operating globally to set standards and solve issues.</li>
+                                    <li>They act as neutral coordinators to distribute resources fairly during major international emergencies.</li>
+                                    <li>These bodies create binding rules and guidelines that influence the internal policies of individual countries.</li>
+                                    <li>They are funded by member nations to tackle issues like global pandemics, extreme poverty, and labor abuse.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Nations use these groups to pool money and deploy highly specialized experts to crisis zones rapidly.</li>
+                                    <li>They are important because they provide a standardized, massive response to problems that overwhelm local governments.</li>
+                                </ul>
+                                <p><strong>Subtopics and Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>UNICEF:</em> Focuses entirely on children's health, nutrition, and education.</li>
+                                    <li><em>WHO:</em> Directs and manages global public health responses.</li>
+                                    <li><em>UNHCR:</em> Protects refugees and assists in their voluntary repatriation.</li>
+                                    <li><em>ILO:</em> Sets global labor standards and fights child labor.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> WHO releasing specific public guidelines for handwashing during a flu outbreak.</li>
+                                    <li><em>Complex:</em> UNHCR setting up, funding, and managing a massive border camp for one million displaced people.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Organization</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">WHO / UNICEF</td><td class="py-2 px-4 border-b">Managing health and children's specific issues.</td><td class="py-2 px-4 border-b">Global agencies are too bureaucratic. We need decentralized models.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">ILO / UNHCR</td><td class="py-2 px-4 border-b">Global labor standards and refugee protection.</td><td class="py-2 px-4 border-b">Open borders and remote work will challenge their traditional mandates.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <!-- Module 6 -->
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-2xl font-bold text-blue-700 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Module 6: ICT for Social Work (Topics 20 to 25)
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <!-- Topic 20 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 20: Organizing People and Ideas
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>This involves using information and communication technology to quickly mobilize communities for action.</li>
+                                    <li>It represents a major shift from physical organizing to using digital platforms to coordinate large groups.</li>
+                                    <li>The practice relies heavily on rapid data management, social media networks, and secure communication tools.</li>
+                                    <li>It allows social workers to reach massive audiences and distribute vital information almost instantly.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Activists use these digital tools to organize massive protests and raise funds overnight.</li>
+                                    <li>It is important because it radically reduces the time and money required to start a social movement.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Heavily relies on rapid data management and digital coordination tools.</li>
+                                    <li>It bypasses traditional media gatekeepers.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Creating a local WhatsApp group for a neighborhood watch program.</li>
+                                    <li><em>Complex:</em> Using Geographic Information Systems to map poverty zones and predict where social unrest will happen next.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Concept</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody><tr><td class="py-2 px-4 border-b font-medium">ICT Mobilization</td><td class="py-2 px-4 border-b">Using tech to organize community action fast.</td><td class="py-2 px-4 border-b">Social movements are algorithmic. Workers must understand search trends.</td></tr></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 21 & 22 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 21 & 22: Sharing Norms and Transparency
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>This is the practice of using the internet to spread cultural values globally and demand government accountability.</li>
+                                    <li>It completely decentralizes information control, taking power away from state run television and newspapers.</li>
+                                    <li>The technology allows common citizens to view exact government budgets and track public spending online.</li>
+                                    <li>It forces institutions to act ethically because their actions are constantly visible to the public.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Watchdog organizations use open data portals to expose corruption and mismanaged funds.</li>
+                                    <li>It is important because transparency builds public trust and deters officials from stealing resources.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>It decentralizes information control.</li>
+                                    <li>It allows common citizens to view government budgets online.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> A viral social media campaign raising awareness about mental health.</li>
+                                    <li><em>Complex:</em> An open source citizen portal that tracks every single dollar spent on a public bridge project.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Concept</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody><tr><td class="py-2 px-4 border-b font-medium">Transparency</td><td class="py-2 px-4 border-b">Open digital access to government data.</td><td class="py-2 px-4 border-b">Blockchain public ledgers will eliminate financial corruption permanently.</td></tr></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 23 & 24 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 23 & 24: Access to Knowledge and Efficient Collaborations
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>This topic covers the use of e learning platforms and cloud based teamwork tools to bypass physical barriers.</li>
+                                    <li>It democratizes education by giving people in remote areas access to the exact same information as city dwellers.</li>
+                                    <li>The technology enables rapid remote coordination across physical borders without the need for expensive travel.</li>
+                                    <li>It allows multiple agencies to work on the exact same document or project simultaneously in real time.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Nonprofits use cloud tools to share sensitive case files securely with specialized doctors across the world.</li>
+                                    <li>It is important because it ensures isolated professionals can access continuous training and global expertise.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Enables rapid remote coordination across physical borders without travel.</li>
+                                    <li>Democratizes high level education.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Taking a free online course on trauma counseling.</li>
+                                    <li><em>Complex:</em> Using Zoom and shared Google Docs to coordinate a massive disaster relief effort between NGOs in Pakistan and donors in the UK.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Concept</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody><tr><td class="py-2 px-4 border-b font-medium">Collab / Knowledge</td><td class="py-2 px-4 border-b">Cloud based teamwork and digital education.</td><td class="py-2 px-4 border-b">Virtual organizations will replace physical NGOs entirely.</td></tr></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <!-- Topic 25 -->
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-xl text-gray-800 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                Topic 25: The Global Village Concept
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <p><strong>Definition:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>This is the core idea that the world is completely connected through technology, making physical distance irrelevant.</li>
+                                    <li>It fundamentally unites the world through instant digital interconnectivity and shared online experiences.</li>
+                                    <li>The concept completely alters how we view citizenship, community membership, and international obligations.</li>
+                                    <li>It means that a crisis happening on one continent is instantly experienced and reacted to globally.</li>
+                                </ul>
+                                <p><strong>Importance and Usage:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Planners use this concept to build global support networks for highly marginalized individuals.</li>
+                                    <li>It is important because it forces nations to realize that isolated problems quickly become global issues.</li>
+                                </ul>
+                                <p><strong>Characteristics:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li>Unites the world through instant digital interconnectivity.</li>
+                                    <li>Alters traditional views of citizenship.</li>
+                                </ul>
+                                <p><strong>Examples:</strong></p>
+                                <ul class="list-disc pl-5">
+                                    <li><em>Simple:</em> Video calling a relative on the other side of the planet for free.</li>
+                                    <li><em>Complex:</em> A social worker in London providing real-time crisis counseling to a refugee stuck in a camp in Greece.</li>
+                                </ul>
+                                <p><strong>Innovative Perspective:</strong> Social workers who refuse to adopt data analytics and digital tools are committing professional negligence. We must build digital first welfare states. A smart contract on a blockchain can distribute welfare funds instantly and without corruption, replacing entire government bureaucracies.</p>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Concept</th><th class="py-2 px-4 border-b text-left">Summary</th><th class="py-2 px-4 border-b text-left">Innovative Perspective</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Global Village</td><td class="py-2 px-4 border-b">A technologically interconnected world reality.</td><td class="py-2 px-4 border-b">Physical borders are obsolete in a modern digital economy.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b font-medium">Digital Welfare</td><td class="py-2 px-4 border-b">State services delivered via smart contracts.</td><td class="py-2 px-4 border-b">A digital first welfare state is the absolute only scalable future.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+            </div>
+
+            <!-- SECTION: EXAM PREP -->
+            <div id="exam-prep" class="space-y-6 content-hidden">
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 border-l-4 border-l-red-500">
+                    <h1 class="text-2xl font-bold text-gray-900 mb-2">High Priority Exam Topics</h1>
+                    <p class="text-gray-600">Based on the Spring 2024 past paper, examiners focus heavily on applied methods, specific organizations, and technology. Click the sections below to expand.</p>
+                </div>
+
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-xl font-bold text-gray-800 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Past Paper Data Mapping
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2">
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                <thead class="bg-gray-100">
+                                    <tr>
+                                        <th class="py-2 px-4 border-b text-left">Past Paper Question</th>
+                                        <th class="py-2 px-4 border-b text-left">Type</th>
+                                        <th class="py-2 px-4 border-b text-left">Topic Match</th>
+                                        <th class="py-2 px-4 border-b text-left">Importance</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td class="py-2 px-4 border-b">Primary and secondary methods</td><td class="py-2 px-4 border-b">Long</td><td class="py-2 px-4 border-b">Topic 6</td><td class="py-2 px-4 border-b font-bold text-red-600">Critical</td></tr>
+                                    <tr><td class="py-2 px-4 border-b">Edhi Foundation services</td><td class="py-2 px-4 border-b">Long</td><td class="py-2 px-4 border-b">Topic 16</td><td class="py-2 px-4 border-b font-bold text-red-600">Critical</td></tr>
+                                    <tr><td class="py-2 px-4 border-b">International organizations</td><td class="py-2 px-4 border-b">Long</td><td class="py-2 px-4 border-b">Topic 19</td><td class="py-2 px-4 border-b font-bold text-red-600">Critical</td></tr>
+                                    <tr><td class="py-2 px-4 border-b">Role of leadership in social work</td><td class="py-2 px-4 border-b">Short</td><td class="py-2 px-4 border-b">Topic 11</td><td class="py-2 px-4 border-b font-bold text-orange-500">High</td></tr>
+                                    <tr><td class="py-2 px-4 border-b">Fields of social work</td><td class="py-2 px-4 border-b">Short</td><td class="py-2 px-4 border-b">Topic 8</td><td class="py-2 px-4 border-b font-bold text-orange-500">High</td></tr>
+                                    <tr><td class="py-2 px-4 border-b">Social institutions types</td><td class="py-2 px-4 border-b">Short</td><td class="py-2 px-4 border-b">Topic 9</td><td class="py-2 px-4 border-b font-bold text-orange-500">High</td></tr>
+                                    <tr><td class="py-2 px-4 border-b">Define social inequality</td><td class="py-2 px-4 border-b">Short</td><td class="py-2 px-4 border-b">Topics 10 & 12</td><td class="py-2 px-4 border-b font-bold text-orange-500">High</td></tr>
+                                    <tr><td class="py-2 px-4 border-b">ICT initiatives in Pakistan</td><td class="py-2 px-4 border-b">Short</td><td class="py-2 px-4 border-b">Topics 20 to 25</td><td class="py-2 px-4 border-b font-bold text-orange-500">High</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-xl font-bold text-gray-800 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Critical Exam Topics Explained
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                1. Primary and Secondary Methods (Topic 6)
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-2">
+                                <p><strong>What to study:</strong> Memorize casework, group work, community organization, social action, research, and administration.</p>
+                                <p><strong>Why it is important:</strong> Forms the absolute foundation of professional practice and forces you to distinguish between direct client contact and indirect policy work.</p>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                2. National and Regional Organizations (Topic 16)
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-2">
+                                <p><strong>What to study:</strong> Focus heavily on the Edhi Foundation, Akhuwat, and the Orangi Pilot Project.</p>
+                                <p><strong>Why it is important:</strong> Pakistan relies heavily on private NGOs. Examiners want to see if you understand local, functional solutions rather than just theory.</p>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                3. International Organizations (Topic 19)
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-2">
+                                <p><strong>What to study:</strong> Memorize the exact functions of WHO, UNICEF, UNHCR, and ILO.</p>
+                                <p><strong>Why it is important:</strong> Global problems span countries and require international funding. Shows you understand global governance and resource distribution.</p>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                4. ICT for Social Work (Topics 20 to 25)
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-2">
+                                <p><strong>What to study:</strong> Focus on citizen budget portals, digital learning platforms, and digital transparency.</p>
+                                <p><strong>Why it is important:</strong> As a Computer Science student, examiners test how your degree applies to scaling social services and exposing corruption.</p>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                5. Social Institutions and Problems (Topics 9, 10, 12)
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-2">
+                                <p><strong>What to study:</strong> Learn functions of family/education. Memorize definitions for inequality and overpopulation.</p>
+                                <p><strong>Why it is important:</strong> Proves you grasp the root structural causes of poverty rather than just treating the symptoms.</p>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                6. The Role of a Social Worker and Leadership (Topic 11)
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-2">
+                                <p><strong>What to study:</strong> Understand the broker, advocate, and leadership roles.</p>
+                                <p><strong>Why it is important:</strong> Proves you know social workers actively lead community initiatives to solve problems.</p>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+            </div>
+
+            <!-- SECTION: SOLVED PAST PAPER -->
+            <div id="solved-paper" class="space-y-6 content-hidden">
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 border-l-4 border-l-green-500">
+                    <h1 class="text-2xl font-bold text-gray-900 mb-2">Solved Exam Questions (UE-473 Spring 2024)</h1>
+                    <p class="text-gray-600">This section contains the fully solved past paper based strictly on your syllabus requirements. Click to expand each section.</p>
+                </div>
+
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-xl font-bold text-gray-800 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Section 1: Short Questions
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                1. In short, explain the role of 'leadership' in "Social Work"
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <ul class="list-disc pl-5">
+                                    <li>Leadership in social work means taking charge to change broken systems and protect vulnerable people.</li>
+                                    <li>It involves directing resources to populations in need very quickly.</li>
+                                    <li>Leaders act as a bridge between struggling citizens and massive government agencies.</li>
+                                    <li>They advocate for new policies to fix the root causes of poverty.</li>
+                                    <li><strong>Innovative Perspective:</strong> Social work leadership must move away from a savior complex. We need decentralized community models where the clients actually lead the programs themselves.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Concept</th><th class="py-2 px-4 border-b text-left">Action</th><th class="py-2 px-4 border-b text-left">Forward Thinking View</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b">Advocacy</td><td class="py-2 px-4 border-b">Fighting for policy changes.</td><td class="py-2 px-4 border-b">Digital platforms make global advocacy instant.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b">Resource Management</td><td class="py-2 px-4 border-b">Distributing funds and care.</td><td class="py-2 px-4 border-b">Automate distribution via smart contracts.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                2. Name the fields of "social work"
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <ul class="list-disc pl-5">
+                                    <li>The main fields of social work are health, education, poverty relief, and minority rights.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Field</th><th class="py-2 px-4 border-b text-left">Primary Focus</th><th class="py-2 px-4 border-b text-left">Innovative View</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b">Health</td><td class="py-2 px-4 border-b">Medical assistance in hospitals.</td><td class="py-2 px-4 border-b">Integrate genetic counseling into basic care.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b">Poverty</td><td class="py-2 px-4 border-b">Economic empowerment.</td><td class="py-2 px-4 border-b">Use direct cryptocurrency transfers.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                3. Name and explain any two types of "social institutions"
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <ul class="list-disc pl-5">
+                                    <li><strong>Family:</strong> This is the primary socialization unit for young children. It shapes initial moral values and provides basic emotional security. The family unit dictates how a child will interact with the broader society.</li>
+                                    <li><strong>Educational:</strong> This institution transmits knowledge and culture to the next generation. Schools prepare individuals to enter the workforce and participate in the economy. They also enforce societal rules and expectations.</li>
+                                    <li><strong>Innovative Perspective:</strong> Traditional schools are failing to prepare kids for an automated future. We must replace rigid classrooms with AI tutored, skill based environments.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Institution</th><th class="py-2 px-4 border-b text-left">Function</th><th class="py-2 px-4 border-b text-left">Future Outlook</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b">Family</td><td class="py-2 px-4 border-b">Early socialization and emotional care.</td><td class="py-2 px-4 border-b">Family structures will adapt to digital living.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b">Educational</td><td class="py-2 px-4 border-b">Transmitting knowledge and skills.</td><td class="py-2 px-4 border-b">AI will replace traditional standardized testing.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                4. Define and explain "social inequality"
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <ul class="list-disc pl-5">
+                                    <li>Social inequality is the uneven distribution of resources, wealth, and opportunities within a society.</li>
+                                    <li>It occurs when certain groups have better access to healthcare and education based purely on their background or wealth.</li>
+                                    <li>This problem directly stalls national development and causes severe political instability.</li>
+                                    <li>It traps specific demographics in cycles of extreme poverty for generations.</li>
+                                    <li><strong>Innovative Perspective:</strong> We cannot fix inequality with simple charity. Governments must implement Universal Basic Income to guarantee a baseline of survival for every single citizen.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Problem</th><th class="py-2 px-4 border-b text-left">Consequence</th><th class="py-2 px-4 border-b text-left">Proposed Solution</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b">Wealth Gap</td><td class="py-2 px-4 border-b">Traps generations in poverty.</td><td class="py-2 px-4 border-b">Implement Universal Basic Income.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b">Resource Hoarding</td><td class="py-2 px-4 border-b">Causes political instability.</td><td class="py-2 px-4 border-b">Tax wealth aggressively.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                5. Name the ICT initiatives in Pakistan for "Social Welfare"
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <ul class="list-disc pl-5">
+                                    <li>Key initiatives include online citizen budget portals, digital e learning platforms, and citizen complaint apps.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Initiative Type</th><th class="py-2 px-4 border-b text-left">Benefit</th><th class="py-2 px-4 border-b text-left">Future Technology</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b">Citizen Portals</td><td class="py-2 px-4 border-b">Increases government transparency.</td><td class="py-2 px-4 border-b">Blockchain public ledgers.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b">E Learning</td><td class="py-2 px-4 border-b">Democratizes access to education.</td><td class="py-2 px-4 border-b">Virtual reality classrooms.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-lg shadow-sm border border-gray-200 group mb-6">
+                    <summary class="p-6 text-xl font-bold text-gray-800 cursor-pointer flex justify-between items-center transition-colors hover:bg-gray-50 rounded-lg">
+                        Section 2: Long Questions
+                        <span class="transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2 space-y-4">
+                        
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                1. Define and explain primary and secondary methods of "social services"?
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <ul class="list-disc pl-5">
+                                    <li><strong>Primary Methods:</strong> These techniques require direct contact with the affected people.</li>
+                                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                                        <li><em>Social Casework:</em> This involves helping individuals solve deeply personal problems. A worker counsels a single client to overcome a specific trauma.</li>
+                                        <li><em>Social Group Work:</em> This uses group dynamics to help members cope with shared issues. A worker facilitates a support group for trauma survivors.</li>
+                                        <li><em>Community Organization:</em> This focuses on mobilizing entire neighborhoods to solve local problems. It empowers a community to build its own sanitation system.</li>
+                                    </ul>
+                                    <li class="mt-2"><strong>Secondary Methods:</strong> These are indirect approaches that support the primary work.</li>
+                                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                                        <li><em>Social Action:</em> This means advocating for major policy changes. It involves organizing strikes or lobbying to pass new laws.</li>
+                                        <li><em>Social Welfare Administration:</em> This involves managing the actual social agencies. It includes budgeting and directing staff.</li>
+                                        <li><em>Social Work Research:</em> This requires studying social problems to find actual solutions. It relies on data to prove if a program works.</li>
+                                    </ul>
+                                    <li class="mt-2"><strong>Innovative Perspective:</strong> Traditional methods are too slow. We must use predictive data analytics to identify community crises before they even happen.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Method Category</th><th class="py-2 px-4 border-b text-left">Specific Method</th><th class="py-2 px-4 border-b text-left">Innovative Application</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b">Primary (Direct)</td><td class="py-2 px-4 border-b">Casework, Group Work, Community.</td><td class="py-2 px-4 border-b">Use VR for remote group therapy sessions.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b">Secondary (Indirect)</td><td class="py-2 px-4 border-b">Action, Administration, Research.</td><td class="py-2 px-4 border-b">Use big data to drive all policy research.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                2. Explain the services of "Edhi Foundation" in Pakistan?
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <ul class="list-disc pl-5">
+                                    <li><strong>Emergency Response:</strong> The foundation operates the largest volunteer ambulance network in the entire world. They reach accident scenes and disaster zones rapidly to save lives.</li>
+                                    <li><strong>Orphanages and Shelters:</strong> They provide safe housing for abandoned children and runaways. They also offer secure shelters for women fleeing domestic violence.</li>
+                                    <li><strong>Healthcare:</strong> The foundation manages free hospitals, maternity wards, and psychiatric care facilities. They provide basic medical care to citizens who cannot afford private doctors.</li>
+                                    <li><strong>Disaster Relief:</strong> They distribute food and water during massive floods and earthquakes across the country.</li>
+                                    <li><strong>Innovative Perspective:</strong> A centralized charity model is highly vulnerable to systemic collapse. The Edhi model needs to decentralize its operations using digital tools to empower local communities to run their own neighborhood branches independently.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Service Category</th><th class="py-2 px-4 border-b text-left">Action Provided</th><th class="py-2 px-4 border-b text-left">Future Improvement</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b">Emergency</td><td class="py-2 px-4 border-b">Ambulance network and rescue.</td><td class="py-2 px-4 border-b">Use drones for faster medical supply delivery.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b">Shelter</td><td class="py-2 px-4 border-b">Housing for orphans and women.</td><td class="py-2 px-4 border-b">Focus on active skills training inside shelters.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="bg-gray-50 rounded border border-gray-200 group/topic">
+                            <summary class="font-bold text-lg text-blue-700 p-4 cursor-pointer flex justify-between items-center hover:bg-gray-100 transition-colors">
+                                3. Name five international social organizations. Explain in details any two?
+                                <span class="transition-transform duration-300 group-open/topic:rotate-180 text-gray-500">
+                                    <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="p-4 pt-0 border-t border-gray-200 mt-2 text-gray-700 space-y-3">
+                                <ul class="list-disc pl-5">
+                                    <li>The five major organizations are UNICEF, WHO, UNHCR, ILO, and UNESCO.</li>
+                                    <li class="mt-2"><strong>World Health Organization (WHO):</strong></li>
+                                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                                        <li>WHO directs and manages global public health responses across borders.</li>
+                                        <li>They set international standards for disease control and distribute vaccines to poor nations.</li>
+                                        <li>They coordinate the massive global response required to stop viral pandemics.</li>
+                                    </ul>
+                                    <li class="mt-2"><strong>United Nations Children's Fund (UNICEF):</strong></li>
+                                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                                        <li>UNICEF focuses entirely on protecting vulnerable children across the globe.</li>
+                                        <li>They provide emergency food, clean water, and educational resources in active war zones.</li>
+                                        <li>They actively fund global task forces to stop child trafficking and forced labor.</li>
+                                    </ul>
+                                    <li class="mt-2"><strong>Innovative Perspective:</strong> Large international organizations are far too bureaucratic and slow. We need highly agile, decentralized global networks that can deploy resources instantly without waiting for political consensus.</li>
+                                </ul>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="min-w-full bg-white border border-gray-300 text-sm">
+                                        <thead class="bg-gray-100"><tr><th class="py-2 px-4 border-b text-left">Organization</th><th class="py-2 px-4 border-b text-left">Global Focus</th><th class="py-2 px-4 border-b text-left">Structural Problem</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="py-2 px-4 border-b">WHO</td><td class="py-2 px-4 border-b">Global public health and pandemics.</td><td class="py-2 px-4 border-b">Too slow to respond due to bureaucracy.</td></tr>
+                                            <tr><td class="py-2 px-4 border-b">UNICEF</td><td class="py-2 px-4 border-b">Child protection and education.</td><td class="py-2 px-4 border-b">Overly reliant on shifting political funding.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script>
+        function switchTab(tabId) {
+            // Hide all content
+            document.getElementById('study-guide').classList.add('content-hidden');
+            document.getElementById('exam-prep').classList.add('content-hidden');
+            document.getElementById('solved-paper').classList.add('content-hidden');
+            
+            // Reset button styles
+            const inactiveClass = 'text-left px-4 py-2 rounded-md text-gray-600 hover:bg-gray-50 transition whitespace-nowrap';
+            document.getElementById('tab-study-guide').className = inactiveClass;
+            document.getElementById('tab-exam-prep').className = inactiveClass;
+            document.getElementById('tab-solved-paper').className = inactiveClass;
+            
+            // Show selected content and set active style
+            document.getElementById(tabId).classList.remove('content-hidden');
+            document.getElementById('tab-' + tabId).className = 'text-left px-4 py-2 rounded-md bg-blue-50 text-blue-700 font-medium hover:bg-blue-100 transition whitespace-nowrap';
+        }
+    </script>
+</body>
+</html>
